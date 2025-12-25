@@ -1,0 +1,1 @@
+a note to self on quick sort in python
